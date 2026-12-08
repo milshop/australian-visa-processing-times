@@ -8,11 +8,11 @@
   ],
   "summary": {
    "occupations": 179,
-   "compared": 112,
-   "exact": 60,
-   "within5": 98,
-   "mae": 3.12,
-   "invitedAgree": 151
+   "compared": 118,
+   "exact": 66,
+   "within5": 107,
+   "mae": 2.8,
+   "invitedAgree": 158
   },
   "rows": [
    {
@@ -26,7 +26,7 @@
     "code": "224111",
     "name": "Actuary",
     "pts": 85,
-    "n": 53,
+    "n": 51,
     "actual": 85
    },
    {
@@ -40,7 +40,7 @@
     "code": "234111",
     "name": "Agricultural Consultant",
     "pts": 90,
-    "n": 26,
+    "n": 27,
     "actual": 85
    },
    {
@@ -54,7 +54,7 @@
     "code": "234112",
     "name": "Agricultural Scientist",
     "pts": 85,
-    "n": 38,
+    "n": 37,
     "actual": 85
    },
    {
@@ -74,8 +74,8 @@
    {
     "code": "232111",
     "name": "Architect",
-    "pts": 95,
-    "n": 3,
+    "pts": 90,
+    "n": 13,
     "actual": 85
    },
    {
@@ -89,7 +89,7 @@
     "code": "252711",
     "name": "Audiologist",
     "pts": 80,
-    "n": 8,
+    "n": 9,
     "actual": 75
    },
    {
@@ -117,7 +117,7 @@
     "code": "234514",
     "name": "Biotechnologist",
     "pts": 90,
-    "n": 48,
+    "n": 47,
     "actual": 85
    },
    {
@@ -131,7 +131,7 @@
     "code": "331111",
     "name": "Bricklayer",
     "pts": 65,
-    "n": 117,
+    "n": 114,
     "actual": 65
    },
    {
@@ -159,14 +159,14 @@
     "code": "331212",
     "name": "Carpenter",
     "pts": 65,
-    "n": 954,
+    "n": 931,
     "actual": 65
    },
    {
     "code": "331211",
     "name": "Carpenter and Joiner",
     "pts": 65,
-    "n": 30,
+    "n": 29,
     "actual": 65
    },
    {
@@ -187,14 +187,14 @@
     "code": "233111",
     "name": "Chemical Engineer",
     "pts": 90,
-    "n": 102,
+    "n": 101,
     "actual": 85
    },
    {
     "code": "234211",
     "name": "Chemist",
     "pts": 90,
-    "n": 37,
+    "n": 36,
     "actual": 85
    },
    {
@@ -221,22 +221,22 @@
    {
     "code": "312211",
     "name": "Civil Engineering Draftsperson",
-    "pts": null,
-    "n": 0,
+    "pts": 90,
+    "n": 10,
     "actual": 85
    },
    {
     "code": "312212",
     "name": "Civil Engineering Technician",
-    "pts": null,
-    "n": 0,
+    "pts": 95,
+    "n": 2,
     "actual": 85
    },
    {
     "code": "272311",
     "name": "Clinical Psychologist",
     "pts": 85,
-    "n": 5,
+    "n": 4,
     "actual": 80
    },
    {
@@ -256,8 +256,8 @@
    {
     "code": "133111",
     "name": "Construction Project Manager",
-    "pts": null,
-    "n": 0,
+    "pts": 90,
+    "n": 8,
     "actual": 85
    },
    {
@@ -306,20 +306,20 @@
     "code": "241111",
     "name": "Early Childhood (Pre-primary School) Teacher",
     "pts": 85,
-    "n": 553,
+    "n": 564,
     "actual": 85
    },
    {
     "code": "224311",
     "name": "Economist",
     "pts": 85,
-    "n": 22,
+    "n": 21,
     "actual": 85
    },
    {
     "code": "272312",
     "name": "Educational Psychologist",
-    "pts": 70,
+    "pts": null,
     "n": 1,
     "actual": null
    },
@@ -334,7 +334,7 @@
     "code": "312311",
     "name": "Electrical Engineering Draftsperson",
     "pts": 85,
-    "n": 5,
+    "n": 4,
     "actual": 85
    },
    {
@@ -348,14 +348,14 @@
     "code": "341111",
     "name": "Electrician (General)",
     "pts": 65,
-    "n": 207,
+    "n": 200,
     "actual": 65
    },
    {
     "code": "341112",
     "name": "Electrician (Special Class)",
     "pts": 70,
-    "n": 14,
+    "n": 13,
     "actual": 70
    },
    {
@@ -376,14 +376,14 @@
     "code": "233411",
     "name": "Electronics Engineer",
     "pts": 95,
-    "n": 24,
+    "n": 28,
     "actual": null
    },
    {
     "code": "253912",
     "name": "Emergency Medicine Specialist",
     "pts": 70,
-    "n": 28,
+    "n": 27,
     "actual": 75
    },
    {
@@ -411,7 +411,7 @@
     "code": "234312",
     "name": "Environmental Consultant",
     "pts": 90,
-    "n": 56,
+    "n": 55,
     "actual": 85
    },
    {
@@ -432,7 +432,7 @@
     "code": "234313",
     "name": "Environmental Research Scientist",
     "pts": 85,
-    "n": 25,
+    "n": 24,
     "actual": 85
    },
    {
@@ -474,7 +474,7 @@
     "code": "334114",
     "name": "Gasfitter",
     "pts": 65,
-    "n": 5,
+    "n": 4,
     "actual": 65
    },
    {
@@ -488,7 +488,7 @@
     "code": "253111",
     "name": "General Practitioner",
     "pts": 75,
-    "n": 358,
+    "n": 359,
     "actual": 75
    },
    {
@@ -509,14 +509,14 @@
     "code": "333111",
     "name": "Glazier",
     "pts": 65,
-    "n": 15,
+    "n": 14,
     "actual": 65
    },
    {
     "code": "234413",
     "name": "Hydrogeologist",
-    "pts": null,
-    "n": 0,
+    "pts": 90,
+    "n": 1,
     "actual": 90
    },
    {
@@ -543,7 +543,7 @@
    {
     "code": "253317",
     "name": "Intensive Care Specialist",
-    "pts": 65,
+    "pts": 80,
     "n": 6,
     "actual": 80
    },
@@ -571,15 +571,15 @@
    {
     "code": "232112",
     "name": "Landscape Architect",
-    "pts": 95,
-    "n": 1,
+    "pts": 90,
+    "n": 3,
     "actual": 85
    },
    {
     "code": "234511",
     "name": "Life Scientist (General)",
     "pts": 85,
-    "n": 57,
+    "n": 59,
     "actual": 85
    },
    {
@@ -614,7 +614,7 @@
     "code": "234516",
     "name": "Marine Biologist",
     "pts": 85,
-    "n": 13,
+    "n": 12,
     "actual": 85
    },
    {
@@ -635,7 +635,7 @@
     "code": "251211",
     "name": "Medical Diagnostic Radiographer",
     "pts": 75,
-    "n": 44,
+    "n": 42,
     "actual": 75
    },
    {
@@ -649,14 +649,14 @@
     "code": "253999",
     "name": "Medical Practitioners nec",
     "pts": 70,
-    "n": 287,
+    "n": 286,
     "actual": 75
    },
    {
     "code": "251212",
     "name": "Medical Radiation Therapist",
-    "pts": 75,
-    "n": 5,
+    "pts": 80,
+    "n": 4,
     "actual": 75
    },
    {
@@ -683,7 +683,7 @@
    {
     "code": "234913",
     "name": "Meteorologist",
-    "pts": 75,
+    "pts": 65,
     "n": 1,
     "actual": null
    },
@@ -691,7 +691,7 @@
     "code": "234517",
     "name": "Microbiologist",
     "pts": 85,
-    "n": 20,
+    "n": 19,
     "actual": 85
    },
    {
@@ -732,15 +732,15 @@
    {
     "code": "211213",
     "name": "Musician (Instrumental)",
-    "pts": null,
-    "n": 0,
+    "pts": 90,
+    "n": 1,
     "actual": 90
    },
    {
     "code": "234999",
     "name": "Natural and Physical Science Professionals nec",
-    "pts": 80,
-    "n": 5,
+    "pts": 85,
+    "n": 4,
     "actual": 85
    },
    {
@@ -789,7 +789,7 @@
     "code": "252411",
     "name": "Occupational Therapist",
     "pts": 75,
-    "n": 83,
+    "n": 85,
     "actual": 75
    },
    {
@@ -809,8 +809,8 @@
    {
     "code": "253514",
     "name": "Orthopaedic Surgeon",
-    "pts": null,
-    "n": 0,
+    "pts": 85,
+    "n": 1,
     "actual": 85
    },
    {
@@ -831,7 +831,7 @@
     "code": "232214",
     "name": "Other Spatial Scientist",
     "pts": 90,
-    "n": 7,
+    "n": 8,
     "actual": 85
    },
    {
@@ -845,7 +845,7 @@
     "code": "332211",
     "name": "Painting Trades Worker",
     "pts": 70,
-    "n": 247,
+    "n": 244,
     "actual": 70
    },
    {
@@ -866,7 +866,7 @@
     "code": "233612",
     "name": "Petroleum Engineer",
     "pts": 85,
-    "n": 13,
+    "n": 12,
     "actual": 85
    },
    {
@@ -880,7 +880,7 @@
     "code": "252511",
     "name": "Physiotherapist",
     "pts": 75,
-    "n": 162,
+    "n": 164,
     "actual": 75
    },
    {
@@ -922,7 +922,7 @@
     "code": "272399",
     "name": "Psychologists nec",
     "pts": 85,
-    "n": 13,
+    "n": 12,
     "actual": 75
    },
    {
@@ -936,7 +936,7 @@
     "code": "254412",
     "name": "Registered Nurse (Aged Care)",
     "pts": 75,
-    "n": 287,
+    "n": 279,
     "actual": 75
    },
    {
@@ -950,14 +950,14 @@
     "code": "254414",
     "name": "Registered Nurse (Community Health)",
     "pts": 80,
-    "n": 15,
+    "n": 14,
     "actual": 75
    },
    {
     "code": "254415",
     "name": "Registered Nurse (Critical Care and Emergency)",
     "pts": 75,
-    "n": 125,
+    "n": 128,
     "actual": 75
    },
    {
@@ -992,7 +992,7 @@
     "code": "254422",
     "name": "Registered Nurse (Mental Health)",
     "pts": 75,
-    "n": 56,
+    "n": 58,
     "actual": 75
    },
    {
@@ -1005,22 +1005,22 @@
    {
     "code": "254423",
     "name": "Registered Nurse (Perioperative)",
-    "pts": 80,
-    "n": 33,
+    "pts": 75,
+    "n": 34,
     "actual": 75
    },
    {
     "code": "254424",
     "name": "Registered Nurse (Surgical)",
     "pts": 75,
-    "n": 59,
+    "n": 60,
     "actual": 75
    },
    {
     "code": "254499",
     "name": "Registered Nurses nec",
     "pts": 75,
-    "n": 1033,
+    "n": 1037,
     "actual": 75
    },
    {
@@ -1034,7 +1034,7 @@
     "code": "241411",
     "name": "Secondary School Teacher",
     "pts": 85,
-    "n": 41,
+    "n": 51,
     "actual": 75
    },
    {
@@ -1048,7 +1048,7 @@
     "code": "272511",
     "name": "Social Worker",
     "pts": 85,
-    "n": 85,
+    "n": 90,
     "actual": 75
    },
    {
@@ -1069,21 +1069,21 @@
     "code": "271311",
     "name": "Solicitor",
     "pts": 90,
-    "n": 105,
+    "n": 102,
     "actual": 85
    },
    {
     "code": "333212",
     "name": "Solid Plasterer",
     "pts": 65,
-    "n": 18,
+    "n": 19,
     "actual": 65
    },
    {
     "code": "251214",
     "name": "Sonographer",
-    "pts": 70,
-    "n": 24,
+    "pts": 75,
+    "n": 23,
     "actual": 75
    },
    {
@@ -1118,14 +1118,14 @@
     "code": "252712",
     "name": "Speech Pathologist",
     "pts": 75,
-    "n": 51,
+    "n": 50,
     "actual": 75
    },
    {
     "code": "224113",
     "name": "Statistician",
     "pts": 90,
-    "n": 75,
+    "n": 73,
     "actual": 85
    },
    {
@@ -1223,7 +1223,7 @@
     "code": "242111",
     "name": "University Lecturer",
     "pts": 80,
-    "n": 415,
+    "n": 404,
     "actual": null
    },
    {
@@ -1244,21 +1244,21 @@
     "code": "234711",
     "name": "Veterinarian",
     "pts": 90,
-    "n": 31,
+    "n": 32,
     "actual": 85
    },
    {
     "code": "333411",
     "name": "Wall and Floor Tiler",
     "pts": 65,
-    "n": 151,
+    "n": 147,
     "actual": 65
    },
    {
     "code": "322313",
     "name": "Welder (First Class)",
-    "pts": 95,
-    "n": 1,
+    "pts": 90,
+    "n": 3,
     "actual": 85
    },
    {
@@ -1280,11 +1280,11 @@
   ],
   "summary": {
    "occupations": 189,
-   "compared": 128,
+   "compared": 129,
    "exact": 77,
-   "within5": 113,
-   "mae": 2.93,
-   "invitedAgree": 162
+   "within5": 114,
+   "mae": 2.98,
+   "invitedAgree": 163
   },
   "rows": [
    {
@@ -1298,7 +1298,7 @@
     "code": "224111",
     "name": "Actuary",
     "pts": 80,
-    "n": 103,
+    "n": 102,
     "actual": 90
    },
    {
@@ -1403,7 +1403,7 @@
     "code": "234514",
     "name": "Biotechnologist",
     "pts": 85,
-    "n": 111,
+    "n": 112,
     "actual": 95
    },
    {
@@ -1424,7 +1424,7 @@
     "code": "331111",
     "name": "Bricklayer",
     "pts": 65,
-    "n": 117,
+    "n": 114,
     "actual": 65
    },
    {
@@ -1452,14 +1452,14 @@
     "code": "331212",
     "name": "Carpenter",
     "pts": 65,
-    "n": 954,
+    "n": 931,
     "actual": 65
    },
    {
     "code": "331211",
     "name": "Carpenter and Joiner",
     "pts": 70,
-    "n": 30,
+    "n": 29,
     "actual": 65
    },
    {
@@ -1515,7 +1515,7 @@
     "code": "312211",
     "name": "Civil Engineering Draftsperson",
     "pts": 85,
-    "n": 157,
+    "n": 156,
     "actual": null
    },
    {
@@ -1550,7 +1550,7 @@
     "code": "133111",
     "name": "Construction Project Manager",
     "pts": 85,
-    "n": 96,
+    "n": 97,
     "actual": 80
    },
    {
@@ -1599,7 +1599,7 @@
     "code": "241111",
     "name": "Early Childhood (Pre-primary School) Teacher",
     "pts": 85,
-    "n": 553,
+    "n": 564,
     "actual": null
    },
    {
@@ -1634,21 +1634,21 @@
     "code": "312312",
     "name": "Electrical Engineering Technician",
     "pts": 85,
-    "n": 28,
+    "n": 27,
     "actual": 80
    },
    {
     "code": "341111",
     "name": "Electrician (General)",
     "pts": 65,
-    "n": 207,
+    "n": 200,
     "actual": 65
    },
    {
     "code": "341112",
     "name": "Electrician (Special Class)",
     "pts": 65,
-    "n": 14,
+    "n": 13,
     "actual": 65
    },
    {
@@ -1676,14 +1676,14 @@
     "code": "233411",
     "name": "Electronics Engineer",
     "pts": 95,
-    "n": 24,
+    "n": 28,
     "actual": 95
    },
    {
     "code": "253912",
     "name": "Emergency Medicine Specialist",
     "pts": 75,
-    "n": 28,
+    "n": 27,
     "actual": 75
    },
    {
@@ -1767,7 +1767,7 @@
     "code": "234212",
     "name": "Food Technologist",
     "pts": 85,
-    "n": 121,
+    "n": 120,
     "actual": 85
    },
    {
@@ -1781,7 +1781,7 @@
     "code": "334114",
     "name": "Gasfitter",
     "pts": 70,
-    "n": 5,
+    "n": 4,
     "actual": 70
    },
    {
@@ -1795,7 +1795,7 @@
     "code": "253111",
     "name": "General Practitioner",
     "pts": 75,
-    "n": 358,
+    "n": 359,
     "actual": 75
    },
    {
@@ -1816,7 +1816,7 @@
     "code": "333111",
     "name": "Glazier",
     "pts": 65,
-    "n": 15,
+    "n": 14,
     "actual": 65
    },
    {
@@ -1850,7 +1850,7 @@
    {
     "code": "253317",
     "name": "Intensive Care Specialist",
-    "pts": 65,
+    "pts": 75,
     "n": 6,
     "actual": 80
    },
@@ -1921,7 +1921,7 @@
     "code": "234516",
     "name": "Marine Biologist",
     "pts": 85,
-    "n": 13,
+    "n": 12,
     "actual": 95
    },
    {
@@ -1963,14 +1963,14 @@
     "code": "253999",
     "name": "Medical Practitioners nec",
     "pts": 75,
-    "n": 287,
+    "n": 286,
     "actual": 75
    },
    {
     "code": "251212",
     "name": "Medical Radiation Therapist",
     "pts": 75,
-    "n": 5,
+    "n": 4,
     "actual": 80
    },
    {
@@ -2039,8 +2039,8 @@
    {
     "code": "261211",
     "name": "Multimedia Specialist",
-    "pts": 95,
-    "n": 42,
+    "pts": 90,
+    "n": 43,
     "actual": 95
    },
    {
@@ -2053,8 +2053,8 @@
    {
     "code": "211213",
     "name": "Musician (Instrumental)",
-    "pts": null,
-    "n": 0,
+    "pts": 100,
+    "n": 1,
     "actual": 80
    },
    {
@@ -2158,7 +2158,7 @@
    {
     "code": "232214",
     "name": "Other Spatial Scientist",
-    "pts": 85,
+    "pts": 80,
     "n": 32,
     "actual": 80
    },
@@ -2173,7 +2173,7 @@
     "code": "332211",
     "name": "Painting Trades Worker",
     "pts": 70,
-    "n": 247,
+    "n": 244,
     "actual": null
    },
    {
@@ -2208,7 +2208,7 @@
     "code": "252511",
     "name": "Physiotherapist",
     "pts": 75,
-    "n": 233,
+    "n": 232,
     "actual": 75
    },
    {
@@ -2264,7 +2264,7 @@
     "code": "254412",
     "name": "Registered Nurse (Aged Care)",
     "pts": 75,
-    "n": 434,
+    "n": 433,
     "actual": 75
    },
    {
@@ -2285,7 +2285,7 @@
     "code": "254415",
     "name": "Registered Nurse (Critical Care and Emergency)",
     "pts": 75,
-    "n": 227,
+    "n": 228,
     "actual": 75
    },
    {
@@ -2313,7 +2313,7 @@
     "code": "254418",
     "name": "Registered Nurse (Medical)",
     "pts": 75,
-    "n": 216,
+    "n": 215,
     "actual": 75
    },
    {
@@ -2334,21 +2334,21 @@
     "code": "254423",
     "name": "Registered Nurse (Perioperative)",
     "pts": 75,
-    "n": 115,
+    "n": 116,
     "actual": 75
    },
    {
     "code": "254424",
     "name": "Registered Nurse (Surgical)",
     "pts": 75,
-    "n": 110,
+    "n": 111,
     "actual": 75
    },
    {
     "code": "254499",
     "name": "Registered Nurses nec",
     "pts": 75,
-    "n": 1616,
+    "n": 1617,
     "actual": 75
    },
    {
@@ -2362,7 +2362,7 @@
     "code": "241411",
     "name": "Secondary School Teacher",
     "pts": 75,
-    "n": 566,
+    "n": 565,
     "actual": 75
    },
    {
@@ -2404,7 +2404,7 @@
     "code": "333212",
     "name": "Solid Plasterer",
     "pts": 65,
-    "n": 18,
+    "n": 19,
     "actual": 65
    },
    {
@@ -2446,7 +2446,7 @@
     "code": "252712",
     "name": "Speech Pathologist",
     "pts": 80,
-    "n": 51,
+    "n": 50,
     "actual": 75
    },
    {
@@ -2558,7 +2558,7 @@
     "code": "242111",
     "name": "University Lecturer",
     "pts": 85,
-    "n": 415,
+    "n": 404,
     "actual": null
    },
    {
@@ -2586,7 +2586,7 @@
     "code": "333411",
     "name": "Wall and Floor Tiler",
     "pts": 65,
-    "n": 151,
+    "n": 147,
     "actual": 65
    },
    {
@@ -2624,10 +2624,10 @@
   "summary": {
    "occupations": 192,
    "compared": 149,
-   "exact": 44,
-   "within5": 114,
-   "mae": 5.17,
-   "invitedAgree": 165
+   "exact": 46,
+   "within5": 115,
+   "mae": 5.1,
+   "invitedAgree": 164
   },
   "rows": [
    {
@@ -2641,7 +2641,7 @@
     "code": "224111",
     "name": "Actuary",
     "pts": 80,
-    "n": 103,
+    "n": 102,
     "actual": 85
    },
    {
@@ -2753,7 +2753,7 @@
     "code": "234514",
     "name": "Biotechnologist",
     "pts": 85,
-    "n": 111,
+    "n": 112,
     "actual": 90
    },
    {
@@ -2774,7 +2774,7 @@
     "code": "331111",
     "name": "Bricklayer",
     "pts": 65,
-    "n": 117,
+    "n": 114,
     "actual": 65
    },
    {
@@ -2802,7 +2802,7 @@
     "code": "331212",
     "name": "Carpenter",
     "pts": 65,
-    "n": 954,
+    "n": 931,
     "actual": 65
    },
    {
@@ -2823,7 +2823,7 @@
     "code": "351311",
     "name": "Chef",
     "pts": 100,
-    "n": 4,
+    "n": 5,
     "actual": null
    },
    {
@@ -2865,7 +2865,7 @@
     "code": "312211",
     "name": "Civil Engineering Draftsperson",
     "pts": 85,
-    "n": 157,
+    "n": 156,
     "actual": null
    },
    {
@@ -2949,7 +2949,7 @@
     "code": "241111",
     "name": "Early Childhood (Pre-primary School) Teacher",
     "pts": 85,
-    "n": 553,
+    "n": 564,
     "actual": 90
    },
    {
@@ -2991,14 +2991,14 @@
     "code": "341111",
     "name": "Electrician (General)",
     "pts": 65,
-    "n": 207,
+    "n": 200,
     "actual": 65
    },
    {
     "code": "341112",
     "name": "Electrician (Special Class)",
     "pts": 65,
-    "n": 14,
+    "n": 13,
     "actual": 65
    },
    {
@@ -3026,14 +3026,14 @@
     "code": "233411",
     "name": "Electronics Engineer",
     "pts": 95,
-    "n": 24,
+    "n": 28,
     "actual": 95
    },
    {
     "code": "253912",
     "name": "Emergency Medicine Specialist",
     "pts": 75,
-    "n": 28,
+    "n": 27,
     "actual": 70
    },
    {
@@ -3053,8 +3053,8 @@
    {
     "code": "233914",
     "name": "Engineering Technologist",
-    "pts": null,
-    "n": 0,
+    "pts": 105,
+    "n": 1,
     "actual": null
    },
    {
@@ -3124,7 +3124,7 @@
     "code": "234212",
     "name": "Food Technologist",
     "pts": 85,
-    "n": 121,
+    "n": 120,
     "actual": 80
    },
    {
@@ -3145,7 +3145,7 @@
     "code": "334114",
     "name": "Gasfitter",
     "pts": 70,
-    "n": 5,
+    "n": 4,
     "actual": 70
    },
    {
@@ -3180,7 +3180,7 @@
     "code": "333111",
     "name": "Glazier",
     "pts": 65,
-    "n": 15,
+    "n": 14,
     "actual": 65
    },
    {
@@ -3214,7 +3214,7 @@
    {
     "code": "253317",
     "name": "Intensive Care Specialist",
-    "pts": 65,
+    "pts": 75,
     "n": 6,
     "actual": 75
    },
@@ -3285,7 +3285,7 @@
     "code": "234516",
     "name": "Marine Biologist",
     "pts": 90,
-    "n": 13,
+    "n": 12,
     "actual": 95
    },
    {
@@ -3334,7 +3334,7 @@
     "code": "251212",
     "name": "Medical Radiation Therapist",
     "pts": 75,
-    "n": 5,
+    "n": 4,
     "actual": 75
    },
    {
@@ -3355,13 +3355,13 @@
     "code": "234912",
     "name": "Metallurgist",
     "pts": 75,
-    "n": 21,
+    "n": 22,
     "actual": 80
    },
    {
     "code": "234913",
     "name": "Meteorologist",
-    "pts": 70,
+    "pts": 65,
     "n": 3,
     "actual": 85
    },
@@ -3404,7 +3404,7 @@
     "code": "261211",
     "name": "Multimedia Specialist",
     "pts": 95,
-    "n": 42,
+    "n": 43,
     "actual": 90
    },
    {
@@ -3537,7 +3537,7 @@
     "code": "332211",
     "name": "Painting Trades Worker",
     "pts": 75,
-    "n": 247,
+    "n": 244,
     "actual": 70
    },
    {
@@ -3572,7 +3572,7 @@
     "code": "252511",
     "name": "Physiotherapist",
     "pts": 75,
-    "n": 233,
+    "n": 232,
     "actual": 70
    },
    {
@@ -3628,7 +3628,7 @@
     "code": "254412",
     "name": "Registered Nurse (Aged Care)",
     "pts": 75,
-    "n": 434,
+    "n": 433,
     "actual": 70
    },
    {
@@ -3649,7 +3649,7 @@
     "code": "254415",
     "name": "Registered Nurse (Critical Care and Emergency)",
     "pts": 75,
-    "n": 227,
+    "n": 228,
     "actual": 70
    },
    {
@@ -3677,7 +3677,7 @@
     "code": "254418",
     "name": "Registered Nurse (Medical)",
     "pts": 75,
-    "n": 216,
+    "n": 215,
     "actual": 70
    },
    {
@@ -3698,21 +3698,21 @@
     "code": "254423",
     "name": "Registered Nurse (Perioperative)",
     "pts": 75,
-    "n": 115,
+    "n": 116,
     "actual": 70
    },
    {
     "code": "254424",
     "name": "Registered Nurse (Surgical)",
     "pts": 75,
-    "n": 110,
+    "n": 111,
     "actual": 70
    },
    {
     "code": "254499",
     "name": "Registered Nurses nec",
     "pts": 75,
-    "n": 1704,
+    "n": 1703,
     "actual": 70
    },
    {
@@ -3726,7 +3726,7 @@
     "code": "241411",
     "name": "Secondary School Teacher",
     "pts": 75,
-    "n": 589,
+    "n": 588,
     "actual": 80
    },
    {
@@ -3761,7 +3761,7 @@
     "code": "271311",
     "name": "Solicitor",
     "pts": 75,
-    "n": 422,
+    "n": 421,
     "actual": 65
    },
    {
@@ -3921,8 +3921,8 @@
    {
     "code": "242111",
     "name": "University Lecturer",
-    "pts": 85,
-    "n": 415,
+    "pts": 90,
+    "n": 404,
     "actual": 90
    },
    {
@@ -3950,7 +3950,7 @@
     "code": "333411",
     "name": "Wall and Floor Tiler",
     "pts": 65,
-    "n": 151,
+    "n": 147,
     "actual": 65
    },
    {
